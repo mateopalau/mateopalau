@@ -1,45 +1,63 @@
-# About Me
+# Mateo Palau
 
-I'm **Mateo Palau**, an AI engineer, builder, and founder of **[Nova Labs Paraguay](https://www.novalabs.com.py/)**.
+**Building AI systems that do work, and systems that verify it.**
 
-I build **AI systems, automation, SaaS products, and production software** focused on solving real-world problems.
+Founder of [Nova Labs](https://www.novalabs.com.py/) · AI Engineer · Asunción, Paraguay
 
-## What I Do
+I'm focused on the transition from AI that generates answers to AI that takes action.
 
-- Founder & CEO at **Nova Labs Paraguay**
-- Build **AI-native products and infrastructure**
-- Develop **AI agents, automation systems, SaaS platforms, and full-stack applications**
-- Work with **Python, TypeScript, Next.js, PostgreSQL, and modern LLM stacks**
-- Explore **agentic systems, reasoning, AI infrastructure, and applied machine learning**
-- Focus on turning ideas into **real, production-ready products**
+My work spans autonomous agents, computer use, AI infrastructure, and independent verification. I'm interested in building systems that are not only capable, but also observable, controllable, and accountable.
 
-## Currently Building
+---
 
-### [Nova Labs Paraguay](https://www.novalabs.com.py/)
+## What I'm Building
 
-AI systems, automation, and B2B software.
+### [DOVREN](https://dovren.novalabs.com.py/)
+**AI that operates your computer.**
 
-## Interests
+A desktop AI operator designed to work across applications, browsers, files, and code, with human oversight and visible execution.
 
-- AI Engineering
-- Agentic Systems
-- LLMs & Reasoning
-- AI Infrastructure
-- Automation
-- SaaS
-- Full-Stack Engineering
-- Applied Machine Learning
+*In development.*
 
-## Principles
+### [TESVEN](https://tesven.novalabs.com.py/)
+**Independent verification for AI-generated work.**
 
-> **Build > talk.**  
-> **Systems > demos.**  
-> **Evidence > hype.**  
-> **Execution > ideas.**
+A verification system that checks whether an AI agent actually achieved its objective, using independent checks, evidence, and reproducible results.
 
-I'm especially interested in building software where **AI is part of the core architecture**, not just an API added on top.
+*Technical release candidate.*
 
-**Based in Paraguay. Building for a global market.**
+### [Nova Labs](https://www.novalabs.com.py/)
+**Applied AI and software engineering.**
+
+The company I'm building in Paraguay, focused on AI systems, business automation, and original software products.
+
+---
+
+## Open Source
+
+### [MCP Doctor](https://github.com/mateopalau/mcp-doctor)
+
+An offline CLI for inspecting Model Context Protocol configurations, detecting exposed secrets, overly broad filesystem permissions, and configuration errors.
+
+Built with a focus on security, practical tooling, and local execution.
+
+---
+
+## Engineering Interests
+
+- **Agentic AI** — Autonomous execution, tool use, and long-running tasks.
+- **AI Reliability** — Independent verification, evaluation, and evidence.
+- **Computer Use** — AI interacting with real software environments.
+- **Systems Engineering** — Persistence, isolation, security, and fault recovery.
+- **Applied ML** — Model capabilities, evaluation, and multilingual AI.
+
+**Technologies:** TypeScript, Python, React, Next.js, Electron, Playwright, PostgreSQL, SQLite.
+
+---
+
+[**Nova Labs**](https://www.novalabs.com.py/) · [**DOVREN**](https://dovren.novalabs.com.py/) · [**TESVEN**](https://tesven.novalabs.com.py/) · [**Email**](mailto:contacto@novalabs.com.py)
+
+*Based in Paraguay. Building for a global market.*
 
 ## 🌐 Socials:
 [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/mateopalau)
