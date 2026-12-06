@@ -46,7 +46,7 @@ Open harness for reproducible AI evaluation with a Paraguayan focus: task schema
 
 ## Background
 
-- Started out building and running Roblox experiences (1.5M+ visits).
+- Started out building and running Roblox experiences (3M+ visits in experiences).
 - Founded Apoyo Escolar Paraguay, an AI platform for school support.
 - Covered by La Nación, InfoNegocios, Crónica, 5Días and La Tribuna. [Press →](https://www.novalabs.com.py/prensa)
 
